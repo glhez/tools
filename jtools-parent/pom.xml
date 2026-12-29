@@ -5,7 +5,7 @@
   <parent>
     <groupId>com.github.glhez.parent</groupId>
     <artifactId>java-25</artifactId>
-    <version>132</version>
+    <version>133</version>
     <!-- NOTE directory parent is an aggregator, which is not this aggregator. Maven will complain. -->
     <relativePath/>
   </parent>
@@ -65,34 +65,15 @@
 
   <repositories>
     <repository>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-      <id>github-glhez-repository-releases</id>
+      <id>glhez-m2-repo-releases</id>
       <url>https://glhez.github.io/maven-repository/releases</url>
-    </repository>
-    <repository>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>github-glhez-repository-snapshots</id>
-      <url>https://glhez.github.io/maven-repository/snapshots</url>
     </repository>
   </repositories>
+
   <pluginRepositories>
     <pluginRepository>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-      <id>github-glhez-repository-plugin-releases</id>
+      <id>glhez-m2-repo-releases</id>
       <url>https://glhez.github.io/maven-repository/releases</url>
-    </pluginRepository>
-    <pluginRepository>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>github-glhez-repository-plugin-snapshots</id>
-      <url>https://glhez.github.io/maven-repository/snapshots</url>
     </pluginRepository>
   </pluginRepositories>
 </project>
